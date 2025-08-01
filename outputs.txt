@@ -1,0 +1,159 @@
+Outputs: 
+
+1. solve.py:
+
+input(cube): "DLURRDFFUBBLDDRBRBLDLRBFRUULFBDDUFBRBBRFUDFLUDLUULFLFR"
+Output:
+
+Solving:
+    DLU
+    RRD
+    FFU
+BBL DDR BRB LDL
+RBF RUU LFB DDU
+FBR BBR FUD FLU
+    DLU
+    ULF
+    LFR
+    DLU
+    RRD
+    FFU
+BBL DDR BRB LDL
+RBF RUU LFB DDU
+FBR BBR FUD FLU
+    DLU
+    ULF
+    LFR
+cross
+Cross:
+    DFF
+    DRR
+    BRL
+RLD LUU BFL DDB
+FBB UUU FFB DDL
+URF RUR URF LBF
+    DLB
+    DLB
+    RLU
+cross_corners
+Corners:
+    FRB
+    RRL
+    RRR
+DFB UUU FBR DDL
+FBB UUU FFR BDL
+RDB UUU FBD BDF
+    LLL
+    LLD
+    DFL
+Second layer:
+    DLB
+    RRR
+    RRR
+FBB UUU FFD LDR
+DBB UUU FFR DDF
+DBB UUU FFB DBF
+    LLL
+    LLL
+    LDR
+Last layer edges
+    LFB
+    RRR
+    RRR
+FBB UUU FFR DDD
+RBB UUU FFL DDD
+RBB UUU FFB LDF
+    LLL
+    LLL
+    DBD
+Last layer corners -- position
+    DDR
+    RRR
+    RRR
+RBB UUU FFF DRB
+LBB UUU FFD BDD
+BBB UUU FFD LDD
+    LLL
+    LLL
+    LFF
+Last layer corners -- orientation
+    RDR
+    RRR
+    RRR
+BBB UUU FFF DRD
+DBB UUU FFF DDB
+BBB UUU FFF DDD
+    LLL
+    LLL
+    LLL
+_handle_last_layer_state2
+Solved
+    FFF
+    FFF
+    FFF
+LLL DDD RRR UUU
+LLL DDD RRR UUU
+LLL DDD RRR UUU
+    BBB
+    BBB
+    BBB
+222 moves: Di B B B D E L Ei Li D B Di R R Z B B B L L R R Zi Bi Ri B R Z B B Bi Ri B R Z 
+B B B B D Bi Di Z B B B D Bi Di Z Z Z B L Bi Li Bi Di B D Zi Zi B B B Bi Di B D B L Bi Li 
+Z B B L Bi Li Bi Di B D Z Z B L Bi Li Bi Di B D Zi B B L Bi Li Bi Di B D Z B B B Bi Di B D 
+B L Bi Li Z X X F F D F R Fi Ri Di Xi Xi X X Z F Li Fi L D F Di Li F L F Zi Li Fi L D F Di 
+Li F L F F F Li Fi L D F Di Li F L F Xi Xi X X F F F Ri Fi R Fi Ri F F R F F F R F Ri F R 
+F F Ri F F Xi Xi X X Z Z Z Di Li Ri S Ri Ri S S Ri Fi Fi R Si Si Ri Ri Si R Fi Fi L D
+
+2. optimize.py:
+
+test sequence: ("Li Li E L Ei Li B Ei R E Ri Z E L Ei Li Zi U U Ui Ui Ui B U B B B Bi "
+                "Ri B R Z U U Ui Ui Ui B U B B B Ri B B R Bi Bi D Bi Di Z Ri B B R Bi "
+                "Bi D Bi Di Z B B Bi Ri B R Z B L Bi Li Bi Di B D B Bi Di B D B L Bi Li "
+                "Z B B B Bi Di B D B L Bi Li Z B Bi Di B D B L Bi Li Z B B B L Bi Li Bi "
+                "Di B D Z X X F F D F R Fi Ri Di Xi Xi X X Li Fi L D F Di Li F L F F Zi "
+                "Li Fi L D F Di Li F L F F Z F Li Fi L D F Di Li F L F Li Fi L D F Di "
+                "Li F L F F Xi Xi X X Ri Fi R Fi Ri F F R F F F R F Ri F R F F Ri F F F "
+                "F Ri Fi R Fi Ri F F R F F F R F Ri F R F F Ri F F Xi Xi X X R R F D Ui "
+                "R R Di U F R R R R F D Ui R R Di U F R R Z Z Z Z Z Z R R F D Ui R R Di "
+                "U F R R Z Z Z Z R R F D Ui R R Di U F R R Z Z Z Z Z Ri S Ri Ri S S Ri "
+                "Fi Fi R Si Si Ri Ri Si R Fi Fi Zi Xi Xi")
+
+Output: 
+316 moves: Li Li E L Ei Li B Ei R E Ri Z E L Ei Li Zi U U Ui Ui Ui B U B B B Bi Ri B R Z U U 
+Ui Ui Ui B U B B B Ri B B R Bi Bi D Bi Di Z Ri B B R Bi Bi D Bi Di Z B B Bi Ri B R Z B L Bi Li
+Bi Di B D B Bi Di B D B L Bi Li Z B B B Bi Di B D B L Bi Li Z B Bi Di B D B L Bi Li Z B B B L 
+Bi Li Bi Di B D Z X X F F D F R Fi Ri Di Xi Xi X X Li Fi L D F Di Li F L F F Zi Li Fi L D F Di 
+Li F L F F Z F Li Fi L D F Di Li F L F Li Fi L D F Di Li F L F F Xi Xi X X Ri Fi R Fi Ri F F R 
+F F F R F Ri F R F F Ri F F F F Ri Fi R Fi Ri F F R F F F R F Ri F R F F Ri F F Xi Xi X X R R F 
+D Ui R R Di U F R R R R F D Ui R R Di U F R R Z Z Z Z Z Z R R F D Ui R R Di U F R R Z Z Z Z R R 
+F D Ui R R Di U F R R Z Z Z Z Z Ri S Ri Ri S S Ri Fi Fi R Si Si Ri Ri Si R Fi Fi Zi Xi Xi
+
+234 moves: Li Li E L Ei Li B Ei R E Ri Mi D M Di Ui B U Bi Bi Ri B R Li B L Bi Ui B B U Bi Bi R 
+Bi Ri Li B B L Bi Bi U Bi Ui B Di B D B L Bi Li Bi Di B B D B L Bi Li Bi Bi Ri B R B D Bi Di Ui 
+B U B R Bi Ri Bi U Bi Ui Bi Li B L B B U B R Bi Ri Ui Li Bi L U B Ui Li B L B B Di Bi D L B Li 
+Di B D B B Zi B Di Bi D L B Li Di B D B Di Bi D L B Li Di B D B B Ui Bi U Bi Ui B B U Bi U B Ui 
+B U B B Ui Ui Bi U Bi Ui B B U Bi U B Ui B U B B Ui B B U U B L Ri U U Li R B B L Ri U U Li R B 
+U U Zi R R B U Di R R Ui D B B U Di R R Ui D B R R Di Si Di Di Si Si Di Bi Bi D S S Di Di S D Bi 
+Bi
+
+Cube after original moves:
+    ORO
+    ORY
+    OGY
+YYW GBW OBG BGB
+WGB RWY WYO BBG
+WRB YWW GOB RRY
+    ROR
+    WOG
+    RYG
+
+Cube after optimized moves:
+    ORO
+    ORY
+    OGY
+YYW GBW OBG BGB
+WGB RWY WYO BBG
+WRB YWW GOB RRY
+    ROR
+    WOG
+    RYG
